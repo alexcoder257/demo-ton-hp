@@ -1,0 +1,63 @@
+import type { ThemeConfig } from "antd";
+
+export const FONT = "var(--font-be-vietnam), system-ui, -apple-system, sans-serif";
+
+export const antdTheme: ThemeConfig = {
+  cssVar: { key: "tonlink" },
+  token: {
+    colorPrimary: "#1a6ce0",
+    colorInfo: "#1a6ce0",
+    colorSuccess: "#047857",
+    colorWarning: "#b45309",
+    colorError: "#dc2626",
+    colorSuccessBg: "#ecfdf5",
+    colorSuccessBorder: "#a7f3d0",
+    colorWarningBg: "#fffbeb",
+    colorWarningBorder: "#fde68a",
+    colorErrorBg: "#fef2f2",
+    colorErrorBorder: "#fecaca",
+    colorTextBase: "#13233a",
+    colorTextSecondary: "#526175",
+    colorTextTertiary: "#5f6e82",
+    colorTextPlaceholder: "#6b7a8f",
+    colorBorderSecondary: "#e8eef7",
+    colorBgLayout: "#f4f7fd",
+    fontFamily: FONT,
+    fontSize: 14,
+    borderRadius: 10,
+    borderRadiusLG: 16,
+    controlHeight: 36,
+    wireframe: false,
+  },
+  components: {
+    Button: {
+      primaryShadow: "0 8px 20px -6px rgba(26,108,224,.5)",
+      fontWeight: 600,
+    },
+    Card: { headerFontSize: 15 },
+    Table: {
+      headerBg: "#f6f9ff",
+      headerColor: "#435266",
+      headerSplitColor: "transparent",
+      rowHoverBg: "#f3f8ff",
+      cellPaddingBlock: 12,
+    },
+    Menu: {
+      darkItemBg: "transparent",
+      darkSubMenuItemBg: "transparent",
+      darkItemSelectedBg: "#ffffff",
+      darkItemSelectedColor: "#0e3473",
+      darkItemHoverBg: "rgba(255,255,255,.1)",
+      darkItemHoverColor: "#ffffff",
+      darkItemColor: "rgba(255,255,255,.92)",
+      darkGroupTitleColor: "#a9bde0",
+      itemBorderRadius: 10,
+      itemHeight: 38,
+      itemMarginInline: 10,
+    },
+    Layout: { siderBg: "transparent", headerBg: "transparent", bodyBg: "transparent" },
+    Tabs: { titleFontSize: 14 },
+    Segmented: { itemSelectedColor: "#1558c0", itemColor: "#435266" },
+    Tag: { defaultBg: "#f1f5fb" },
+  },
+};
